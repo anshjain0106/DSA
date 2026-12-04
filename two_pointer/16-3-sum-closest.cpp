@@ -1,5 +1,10 @@
 // Question Link:- https://leetcode.com/problems/3sum-closest/
 
+// Time Complexity: O(n^2): sorting takes O(n log n), and the nested
+// fixed-index/two-pointer search takes O(n^2).
+// Space Complexity: O(log n) auxiliary space for sorting; the algorithm uses
+// O(1) additional variables.
+
 class Solution {
 public:
     int threeSumClosest(vector<int>& nums, int target) {

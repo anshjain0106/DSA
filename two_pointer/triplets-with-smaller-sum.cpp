@@ -1,5 +1,10 @@
 // Question Link:- https://www.geeksforgeeks.org/problems/count-triplets-with-sum-smaller-than-x5549/1
 
+// Time Complexity: O(n^2), from sorting followed by the fixed-index and
+// two-pointer search.
+// Space Complexity: O(log n) auxiliary space for sorting; the counting
+// algorithm itself uses O(1) extra space.
+
 class Solution {
   public:
     int countTriplets(int sum, vector<int>& arr) {

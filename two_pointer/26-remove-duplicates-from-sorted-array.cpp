@@ -1,5 +1,8 @@
 // Questtion Link:- https://leetcode.com/problems/remove-duplicates-from-sorted-array/
 
+// Time Complexity: O(n), as the scan visits each element at most once.
+// Space Complexity: O(1), because the unique values are written in place.
+
 class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {

@@ -1,5 +1,10 @@
 // Question Link:- https://leetcode.com/problems/3sum/
 
+// Time Complexity: O(n^2): sorting takes O(n log n), followed by an O(n^2)
+// fixed-index and two-pointer search.
+// Space Complexity: O(log n) auxiliary space for sorting; output storage is
+// excluded and depends on the number of distinct triplets returned.
+
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {

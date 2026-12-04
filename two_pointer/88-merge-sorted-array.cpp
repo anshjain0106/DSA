@@ -1,3 +1,7 @@
+// Time Complexity: O(m + n), since each initialized element is considered
+// at most once.
+// Space Complexity: O(1), because the merge is performed in nums1 in place.
+
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {

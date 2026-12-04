@@ -1,5 +1,8 @@
 // Question Link:- https://leetcode.com/problems/two-sum/
 
+// Time Complexity: O(n) average, using unordered_map operations.
+// Space Complexity: O(n) for the hash map in the worst case.
+
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {

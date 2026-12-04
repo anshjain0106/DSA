@@ -6,6 +6,8 @@
 
 // Approach 1:-
 // 1. Split the sorted input into two sorted groups. Negative values are stored in increasing order, so their squares are in decreasing order; positives already have squares in increasing order.
+// Time Complexity: O(n), including splitting, reversing, and merging the groups.
+// Space Complexity: O(n) for the negative and positive square vectors.
 class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
@@ -52,6 +54,8 @@ public:
 // 1. Split the sorted input into two sorted groups i.e. Negative values and Positive values. 
 // 2. Check the above two groups and compare the absolute values of the negative and positive values.
 // 3. Append the smaller square to the result vector.
+// Time Complexity: O(n), including splitting and merging the two groups.
+// Space Complexity: O(n) for the two groups and the returned result vector.
 class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
