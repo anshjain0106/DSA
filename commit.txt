@@ -1,4 +1,5 @@
 1. First Commit in this repo.
 2. Two pointers:- Commit 1.
 3. Two pointers:- Commit 2 (ThreeSums and variation solved).
-3. Two pointers:- Commit 3 (TwoSum variation solved).
+4. Two pointers:- Commit 3 (TwoSum variation solved).
+5. Two pointers:- Commit 4 (4sum and variation solved).
