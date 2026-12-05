@@ -3,3 +3,5 @@
 3. Two pointers:- Commit 2 (ThreeSums and variation solved).
 4. Two pointers:- Commit 3 (TwoSum variation solved).
 5. Two pointers:- Commit 4 (4sum and variation solved).
+6. Sliding window:- Commit 1 (Subarray questions)
+7. Sliding window:- Commit 1 (Subarray, substring variation questions)
