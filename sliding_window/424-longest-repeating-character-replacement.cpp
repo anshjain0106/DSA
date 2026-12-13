@@ -2,6 +2,8 @@
 // maxOccurence scans a fixed 26-entry frequency array.
 // Space Complexity: O(26) = O(1), for uppercase English letter frequencies.
 
+// Question Link: https://leetcode.com/problems/longest-repeating-character-replacement/
+
 class Solution {
 public:
     // Return the count of the most frequent character in the current window.
