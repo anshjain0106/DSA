@@ -7,3 +7,4 @@
 7. Sliding window:- Commit 2 (Subarray, substring variation questions)
 8. Sliding window:- Commit 3 (LC 424, 1004 solved)
 9. Sliding window Done and introduction of slow and fast pointers.
+10. Slow and fast pointer:- Completed.
